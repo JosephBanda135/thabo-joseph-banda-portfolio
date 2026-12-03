@@ -45,3 +45,20 @@ h3 {
     padding: 0 32px;
   }
 }
+
+.section {
+  padding: 40px 0;
+}
+
+.section-label {
+  margin: 0 0 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+.section-label span {
+  color: var(--green-dark);
+}
