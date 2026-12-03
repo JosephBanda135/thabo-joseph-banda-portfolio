@@ -1,7 +1,21 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import HeroSection from "./components/HeroSection.vue";
 </script>
 
 <template>
-  <HelloWorld />
+  <header class="topbar">
+    <div class="container">Portfolio</div>
+  </header>
+  <main>
+    <HeroSection />
+  </main>
 </template>
+
+<style scoped>
+.topbar {
+  padding: 16px 0;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  border-bottom: 1px solid rgba(53, 73, 94, 0.1);
+}
+</style>
