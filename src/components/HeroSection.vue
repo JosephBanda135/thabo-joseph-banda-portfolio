@@ -24,7 +24,20 @@
 
 <style scoped>
 .hero {
-  padding: 48px 0 56px;
+  padding: 72px 0 88px;
+  color: #fff;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(66, 184, 131, 0.25),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(34, 48, 64, 0.9) 0%,
+      rgba(34, 48, 64, 0.75) 100%
+    ),
+    url("../assets/hero-bg.jpg") 70% center / cover no-repeat;
 }
 
 .badge {
@@ -33,7 +46,8 @@
   gap: 8px;
   margin: 0 0 24px;
   padding: 6px 14px;
-  background: rgba(66, 184, 131, 0.15);
+  background: rgba(66, 184, 131, 0.2);
+  color: #fff;
   border-radius: 999px;
   font-size: 0.75rem;
   font-weight: 600;
@@ -45,25 +59,28 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--green-dark);
+  background: var(--green);
 }
 
 .name {
-  font-size: clamp(2rem, 8vw, 3.5rem);
-  line-height: 1.1;
+  font-size: clamp(2.6rem, 11vw, 5rem);
+  line-height: 1.05;
   font-weight: 700;
+  text-wrap: balance;
 }
 
 .title {
-  margin: 8px 0 0;
+  margin: 12px 0 0;
   font-family: var(--font-heading);
-  font-size: clamp(1.15rem, 4vw, 1.5rem);
+  font-size: clamp(1.3rem, 5vw, 1.9rem);
   font-weight: 500;
 }
 
 .tagline {
   margin: 16px 0 32px;
-  font-size: 1.1rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--green);
 }
 
 .buttons {
@@ -82,13 +99,14 @@
 }
 
 .btn-primary {
-  background: var(--green-dark);
-  color: #fff;
+  background: var(--green);
+  color: #10202f;
 }
+
 .btn-secondary {
-  background: var(--card);
-  color: var(--slate);
-  border: 1px solid rgba(53, 73, 94, 0.2);
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
 }
 
 @media (max-width: 480px) {

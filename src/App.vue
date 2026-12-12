@@ -22,8 +22,9 @@ import ContactSection from "./components/ContactSection.vue";
 <style scoped>
 .topbar {
   padding: 16px 0;
+  background: #223040;
+  color: #fff;
   font-family: var(--font-heading);
   font-weight: 600;
-  border-bottom: 1px solid rgba(53, 73, 94, 0.1);
 }
 </style>

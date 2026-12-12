@@ -327,4 +327,17 @@ const moreWork = [
 .mini-link:hover {
   text-decoration: underline;
 }
+
+.case,
+.mini {
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.case:hover,
+.mini:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(53, 73, 94, 0.15);
+}
 </style>
