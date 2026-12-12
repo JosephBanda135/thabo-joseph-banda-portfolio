@@ -102,7 +102,6 @@ const moreWork = [
           :key="project.name"
           class="case"
         >
-          <!-- Swap this banner for a real screenshot later -->
           <div class="banner">
             <span class="banner-label">{{ project.banner }}</span>
             <span class="banner-name">{{ project.name }}</span>
@@ -129,24 +128,6 @@ const moreWork = [
             </a>
           </div>
         </article>
-        <h3 class="more-heading">More work</h3>
-        <div class="mini-grid">
-          <article v-for="item in moreWork" :key="item.name" class="mini">
-            <h4>{{ item.name }}</h4>
-            <p>{{ item.description }}</p>
-            <ul class="mini-tech">
-              <li v-for="t in item.tech" :key="t">{{ t }}</li>
-            </ul>
-            <a
-              :href="item.link"
-              class="mini-link"
-              target="_blank"
-              rel="noopener"
-            >
-              View code ↗
-            </a>
-          </article>
-        </div>
         <h3 class="more-heading">More work</h3>
         <div class="mini-grid">
           <article v-for="item in moreWork" :key="item.name" class="mini">
