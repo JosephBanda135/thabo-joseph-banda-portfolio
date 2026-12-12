@@ -43,6 +43,49 @@ const caseStudies = [
     link: "https://github.com/JosephBanda135/LCA_C2_Core_Project_ModernTech_HR_System",
   },
 ];
+const moreWork = [
+  {
+    name: "TechVibe",
+    description:
+      "Vue 3 product catalogue talking to a custom Express API; add and remove products with no page reloads.",
+    tech: ["Vue 3", "Express", "Axios"],
+    link: "https://github.com/JosephBanda135/LCA-Vue-Node-Integration",
+  },
+  {
+    name: "Cooking Masterclass Catalogue",
+    description: "Course listing with sold-out status and a wishlist counter.",
+    tech: ["Vue 3", "Vite"],
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-01",
+  },
+  {
+    name: "Cape Town Food Fest Tickets",
+    description:
+      "Bronze, Silver and Gold ticket tiers as reusable components with props and a favourite button.",
+    tech: ["Vue 3", "Vite"],
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-02",
+  },
+  {
+    name: "Homes & Beyond",
+    description:
+      "Property listings with search and price sorting using computed properties.",
+    tech: ["Vue 3", "Vite"],
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-03",
+  },
+  {
+    name: "FlexZone Fitness Scheduler",
+    description:
+      "Add and delete fitness class sessions with form validation and a live session count.",
+    tech: ["Vue 3", "Vite"],
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-04",
+  },
+  {
+    name: "Cooking Masterclass Checkout",
+    description:
+      "Shopping cart with quantity controls and live subtotal, tax and total.",
+    tech: ["Vue 3", "Vite"],
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-05",
+  },
+];
 </script>
 
 <template>
@@ -86,6 +129,42 @@ const caseStudies = [
             </a>
           </div>
         </article>
+        <h3 class="more-heading">More work</h3>
+        <div class="mini-grid">
+          <article v-for="item in moreWork" :key="item.name" class="mini">
+            <h4>{{ item.name }}</h4>
+            <p>{{ item.description }}</p>
+            <ul class="mini-tech">
+              <li v-for="t in item.tech" :key="t">{{ t }}</li>
+            </ul>
+            <a
+              :href="item.link"
+              class="mini-link"
+              target="_blank"
+              rel="noopener"
+            >
+              View code ↗
+            </a>
+          </article>
+        </div>
+        <h3 class="more-heading">More work</h3>
+        <div class="mini-grid">
+          <article v-for="item in moreWork" :key="item.name" class="mini">
+            <h4>{{ item.name }}</h4>
+            <p>{{ item.description }}</p>
+            <ul class="mini-tech">
+              <li v-for="t in item.tech" :key="t">{{ t }}</li>
+            </ul>
+            <a
+              :href="item.link"
+              class="mini-link"
+              target="_blank"
+              rel="noopener"
+            >
+              View code ↗
+            </a>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -195,5 +274,76 @@ const caseStudies = [
   font-weight: 600;
   text-align: center;
   text-decoration: none;
+}
+
+.more-heading {
+  margin: 48px 0 16px;
+  font-size: 1.3rem;
+}
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 600px) {
+  .mini-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .mini-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.mini {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: var(--card);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(53, 73, 94, 0.08);
+}
+
+.mini h4 {
+  margin: 0 0 8px;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+}
+
+.mini p {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+}
+
+.mini-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.mini-tech li {
+  padding: 3px 8px;
+  background: rgba(53, 73, 94, 0.08);
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.mini-link {
+  margin-top: auto;
+  color: var(--green-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mini-link:hover {
+  text-decoration: underline;
 }
 </style>
