@@ -55,35 +55,28 @@ const moreWork = [
     name: "Cooking Masterclass Catalogue",
     description: "Course listing with sold-out status and a wishlist counter.",
     tech: ["Vue 3", "Vite"],
-    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-01",
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/week9-vuejs-ex-01",
   },
   {
     name: "Cape Town Food Fest Tickets",
     description:
       "Bronze, Silver and Gold ticket tiers as reusable components with props and a favourite button.",
     tech: ["Vue 3", "Vite"],
-    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-02",
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/week9-vuejs-ex-02",
   },
   {
     name: "Homes & Beyond",
     description:
       "Property listings with search and price sorting using computed properties.",
     tech: ["Vue 3", "Vite"],
-    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-03",
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/week9-vuejs-ex-03",
   },
   {
     name: "FlexZone Fitness Scheduler",
     description:
       "Add and delete fitness class sessions with form validation and a live session count.",
     tech: ["Vue 3", "Vite"],
-    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-04",
-  },
-  {
-    name: "Cooking Masterclass Checkout",
-    description:
-      "Shopping cart with quantity controls and live subtotal, tax and total.",
-    tech: ["Vue 3", "Vite"],
-    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-05",
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/week9-vuejs-ex-04",
   },
 ];
 </script>
