@@ -78,6 +78,13 @@ const moreWork = [
     tech: ["Vue 3", "Vite"],
     link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/week9-vuejs-ex-04",
   },
+  {
+    name: "Cooking Masterclass Checkout",
+    description:
+      "Shopping cart with quantity controls and live subtotal, tax and total.",
+    tech: ["Vue 3", "Vite"],
+    link: "https://github.com/JosephBanda135/LCA-VueJS-Exercises/tree/Week9-vuejs-ex-05",
+  },
 ];
 </script>
 
